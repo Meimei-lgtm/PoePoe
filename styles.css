@@ -1,0 +1,453 @@
+/* General Styles */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #a4948e;
+  }
+  
+  nav {
+    background: #4a341f;
+    color: #fff;
+    padding: 1rem;
+    position: fixed;
+    z-index: 3;
+    width: 100%;
+    top: 0;
+  }
+  
+  nav ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    justify-content: space-around;
+  }
+  
+  nav a {
+    color: #fff;
+    text-decoration: none;
+    transition: all 0.3s ease;
+  }
+  
+  nav a:hover {
+    text-decoration: underline;
+    background-color: #8a7979;
+    color: black;
+    padding: 10px;
+    border-radius: 10px;
+  }
+  
+  header {
+    text-align: center;
+
+  }
+  
+  .slideshow img {
+    width: 100%;
+    height: auto;
+  }
+  
+  main {
+    padding: 2rem;
+    margin-bottom: 100px;
+  }
+
+  main h1 {
+    margin-top: 80px;
+  }
+
+  .main-index-h1 {
+    margin-top: 10px;
+  }
+  
+  footer {
+    background: #4a341f;
+    color: #fff;
+    text-align: center;
+    padding: 1rem;
+    bottom: 0;
+    width: 100%;
+  }
+  
+  /* Modal Styles */
+  .modal {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+  }
+  
+  .modal-content {
+    background: #fff;
+    padding: 2rem;
+    width: 50%;
+    margin: 10% auto;
+    text-align: center;
+  }
+  
+  .close {
+    float: right;
+    cursor: pointer;
+  }
+  
+  /* Coffee and Equipment List Styles */
+  .coffee-list, .equipment-list, .event-list, .cart-items{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+  }
+  
+  .coffee-item, .equipment-item, .event-item, .cart-item{
+    border: 1.5px solid #6b4520;
+    padding: 1rem;
+    width: 30%;
+    text-align: center;
+    border-radius: 10px;
+  }
+  .event-item{
+    background-color: #B5A9A4;
+  }
+  .coffee-item{
+     border-radius: 10px;
+  }
+  .equipment-item img{
+    width:40%;
+    Height:40%;
+    border: 3px insert #6b4520;
+    border-radius:50% ;
+  }
+
+  .equipment-item iframe{
+    width: 80%;
+    height: 50%;
+  }
+
+  #roundcorner
+  {
+    border-radius: 10px;
+  } 
+
+  .coffee-item img{
+    max-width: 50%;
+    height: 50%;
+  }
+
+  .coffee-item iframe{
+    width: 90%;
+    height: 70%;
+  }
+
+  .equipment-list{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+ /* Widget Styles */
+.widget {
+  margin: 2rem 0;
+  padding: 1rem;
+  background: #bca698;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+}
+
+.widget h2 {
+  margin-bottom: 1rem;
+}
+
+.social-media-feed {
+  display: flex;
+  justify-content: center;
+}
+
+.map iframe {
+  border: none;
+  border-radius: 5px;
+}
+
+/* reCAPTCHA Styles */
+.g-recaptcha {
+  margin: 1rem 0;
+}
+
+.design{
+  width: 120px;
+  padding: 10px;
+  font-size: 15px;
+  color: rgb(0, 0, 0);
+  text-decoration: none;
+  border: 3px solid rgb(91, 70, 59);
+  background-color: rgb(137, 111, 93);
+  border-radius: 7px;
+}
+
+#bgcolor {
+  background-color: rgb(181, 170, 164);
+}
+
+.offer{
+  width: 80%;
+  margin: 20px auto;
+  padding: 10px;
+}
+.offer-item{
+  display: flex;
+  gap:20px;
+  margin-bottom: 30px;
+  background-color: rgb(156, 131, 112);
+  border-radius: 10px;
+}
+.offer-items img{
+  width: 15%;
+  height: 30%;
+  border: 5px solid #5b3a2e;
+}
+.container{
+  width: 90%;
+  margin: 5px auto;
+  display: flex;
+  gap:10px;
+}
+
+.row a {
+  text-decoration: none;
+  color: black;
+  background-color: rgb(156, 131, 112);
+  padding: 10px 20px;
+  border-radius: 10px;
+  transition: all 0.5s ease;
+  width: 30%;
+}
+
+.row a:hover {
+  background-color: #5b3a2e;
+  color: white;
+}
+
+.row{
+  width: 24%;
+  padding: 10px;
+  background-color:rgb(173, 141, 119);
+  border-radius: 10px;
+  display: flex;
+  justify-content: space-between;
+  flex-direction: column;
+}
+.row:nth-child(even)
+{
+  background-color: #b99a8e;
+  border-radius: 10px;
+}
+
+.archor{
+  margin-left: 80%;
+  color: rgb(132, 88, 57);
+  font-size: 20px;
+  font-weight: bold;
+}
+/* Dropdown Styles */
+nav ul li {
+  position: relative;
+}
+
+nav ul li ul {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background: #444;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+  min-width: 150px;
+  z-index: 1000;
+}
+
+nav ul li:hover ul {
+  display: block;
+}
+
+nav ul li ul li {
+  width: 100%;
+}
+
+nav ul li ul li a {
+  display: block;
+  padding: 0.5rem 1rem;
+  color: #fff;
+  background: #444;
+}
+
+nav ul li ul li a:hover {
+  background: #666;
+}
+.slideshow-container {
+  position: relative;
+  max-width: 100%;
+  max-height: 300px;
+  margin: auto;
+  overflow: hidden;
+  object-fit: contain;
+}
+.slideshow img {
+  width: 100%;
+  height: 350px;
+  display: none;
+}
+.slideshow img.active {
+  display: block;
+}
+.music{
+  background-color: rgb(105, 88, 76);
+  color:white;
+  border-radius: 10px;
+  font-size: medium;
+  width: 100px;
+  height: 30px;
+  margin: 5px;
+  float: right;}
+  /* Shopping Cart */
+.view-cart, .back-button {
+  display: inline-block;
+  margin-top: 20px;
+  color: #fff;
+  background-color: #775e48;
+  padding: 10px 15px;
+  text-decoration: none;
+  border-radius: 5px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  background: #fff;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+th, td {
+  padding: 12px;
+  text-align: center;
+  border-bottom: 1px solid #ddd;
+}
+
+th {
+  background-color: #eee;
+}
+
+
+.cart-buttons {
+  margin-top: 20px;
+  display: flex;
+  gap: 20px;
+  justify-content: space-between;
+}
+
+.back-button, .checkout-button, .add-to-cart {
+  padding: 10px 15px;
+  background-color: #3e2723;
+  color: white;
+  text-decoration: none;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.back-button:hover, .checkout-button:hover {
+  background-color: #2e1c17;
+}
+.footerMenu {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+  }
+
+  .footerMenu-item{
+    display: flex;
+    justify-content: start;
+    font-weight: 100;
+    font-size: 12px;
+    cursor: pointer;
+  }
+
+  h3 {
+    display: flex;
+    justify-content: start;
+  }
+
+.testimonial-container {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  justify-content: center;
+  padding: 20px;
+}
+
+.testimonial-card {
+  position: relative;
+  width: 250px;
+  border-radius: 20px;
+  padding: 20px;
+  color: #fff;
+  box-shadow: 0 8px 20px #896F5C;
+}
+
+.red-card {
+  background-color: #ad9380;
+  color: #000;
+}
+
+.blue-card {
+  background-color: #896F5C;
+  color: #000;
+}
+
+.white-card {
+  background-color: #ad9380;
+  color: #000;
+}
+
+.user-img {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  position: absolute;
+  top: -25px;
+  left: -25px;
+  border: 3px solid  #6b503d;
+  object-fit: cover;
+}
+
+.user-name {
+  font-size: 1.2em;
+  font-weight: bold;
+  margin: 20px 0 10px;
+}
+
+.user-feedback {
+  font-size: 0.9em;
+  line-height: 1.5;
+}
+
+.quote-icon {
+  font-size: 1.2em;
+  color: #ccc;
+  position: absolute;
+  top: 15px;
+  left: 15px;
+}
+
+.bottom-quote-icon {
+  text-align: right;
+  font-size: 1.2em;
+  color: #ccc;
+  margin-top: 10px;
+}
+
+.stars {
+  color: gold;
+  margin-bottom: 10px;
+}

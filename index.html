@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bean Boutique - Home</title>
+  <link rel="stylesheet" href="styles.css">
+  <!-- reCAPTCHA API -->
+  <script src="https://www.google.com/recaptcha/api.js" async defer></script>
+</head>
+<body>
+  <!-- Navigation Bar -->
+  <nav>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="coffee.html">Coffee Selection</a>
+         <ul>
+        <li><a href="affogato.html">Affogato</a></li>
+        <li><a href="frappuccino.html">Frappuccino</a></li>
+        <li><a href="macchiato.html">Macchiato</a></li>
+        <li><a href="lungo.html">Lungo</a></li>
+        <li><a href="cortado.html">Cortado</a></li>
+        <li><a href="latte.html">Latte</a></li>
+        </ul>
+      </li>
+      
+      <li><a href="brewing.html">Brewing Equipment</a></li>
+      <li><a href="events.html">Events & Workshops</a></li>
+      <li><a href="cart.html">Shopping Cart</a></li>
+      <li><a href="offers.html">Special Offers</a></li>
+    </ul>
+  </nav>
+
+
+  <header>
+    <div class="slideshow-container">
+      <div class="slideshow">
+        <img src="img/landscape.jpg" alt="Coffee Beans" class="active">
+        <img src="img/landscape1.jpg" alt="Brewing Equipment">
+        <img src="img/landscape2.jpg" alt="People Enjoying Coffee">
+        <img src="img/landscape3.jpg" alt="People Enjoying Coffee">
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main>
+    <section class="welcome">
+      <audio id="myAudio">
+        <source src="music/music.mp3" type="audio/mpeg">
+      </audio>
+
+      <button class="music" onclick="playAudio()">Play Music</button>
+
+      <script>
+        let musicMark = false;
+
+        function playAudio() {
+          if (musicMark) {
+            var audio = document.getElementById("myAudio");
+            audio.pause().then(() => {
+              console.log("Audio playing...");
+            }).catch(error => {
+              console.log("Playback error:", error);
+            });
+            musicMark=false;
+          } else {
+            var audio = document.getElementById("myAudio");
+            audio.play().then(() => {
+              console.log("Audio playing...");
+            }).catch(error => {
+              console.log("Playback error:", error);
+            });
+            musicMark = true;
+          }
+        }
+      </script>
+
+      <h1 class="main-index-h1">Welcome to Bean Boutique</h1>
+      <p>Discover the finest coffee blends and brewing equipment.</p>
+    </section>
+
+    <div class="container">
+      <div class="row">
+        <h2>Coffee Selection</h2>
+        <p>Here are six types of coffee available on the coffee selection menu: Affogato, Frappuccino, Macchiato, Lungo, Cortado, and Latte. Each of these coffee types is further categorized into different subtypes.</p>
+        <a href="coffee.html">More...</a>
+      </div>
+      <div class="row row1">
+         <h2>Brewing</h2>
+         <p>There are ten types of brewing equipment, and these are essential tools used in a coffee shop. Instructional videos demonstrating how to use each item are also included below.</p>
+         <a href="brewing.html">More...</a>
+      </div>
+      <div class="row">
+         <h2>Events & Workshops</h2>
+         <p>This platform not only showcases past events and workshops, but it also allows users to easily register for upcoming ones.</p>
+         <a href="events.html">More...</a>
+      </div>
+      <div class="row row1">
+         <h2>Special Offers</h2>
+         <p>It provides access to view weekly special offers and discounts.</p>
+          <a href="offers.html">More...</a>
+      </div>
+    </div>
+
+    <!-- Social Media Feed Widget -->
+    <section class="widget">
+      <h2>Customer feedbacks</h2>
+     <div class="testimonial-container">
+  <!-- Card 1 -->
+  <div class="testimonial-card red-card">
+    <img src="img/cuteboy.jpg" alt="Hiru" class="user-img">
+    <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
+    <h3 class="user-name">Hiru</h3>
+    <p class="user-feedback">
+      Absolutely loved the cozy vibe! The coffee was on point and the staff were super friendly. My new go-to spot. Would’ve been perfect if there were a few more seats during busy hours.
+    </p>
+    <div class="bottom-quote-icon"><i class="fas fa-fire"></i></div>
+  </div>
+
+  <!-- Card 2 -->
+  <div class="testimonial-card blue-card">
+    <img src="img/cutegirl.jpg" alt="Mira" class="user-img">
+    <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
+    <h3 class="user-name">Mira</h3>
+    <div class="stars">
+      <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+    </div>
+    <p class="user-feedback">
+      The pastries were chefs kiss. Everything tasted fresh and homemade. You can really tell they care about quality. Highly recommend the Blue Spirulina Latte!
+    </p>
+    <div class="bottom-quote-icon"><i class="fas fa-fire"></i></div>
+  </div>
+
+  <!-- Card 3 -->
+  <div class="testimonial-card white-card">
+    <img src="img/cuteboy1.jpg" alt="Jona" class="user-img">
+    <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
+    <h3 class="user-name">Jona</h3>
+    <p class="user-feedback">
+      Came in just to grab a quick coffee… ended up staying for an hour. Chill vibes, solid playlist, and great service. The iced caramel latte was a game changer!
+    </p>
+    <div class="bottom-quote-icon"><i class="fas fa-fire"></i></div>
+  </div>
+</div>
+    </section>
+
+    <!-- Interactive Map Widget -->
+    <section class="widget">
+      <h2>Visit Us</h2>
+      <div class="map">
+        <!-- Google Maps Embed (Replace with your location) -->
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3153.8354345093747!2d144.9537353153166!3d-37.816279742021665!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6ad642af0f11fd81%3A0xf577d8a32f7f8c8!2sBean%20Boutique!5e0!3m2!1sen!2sus!4v1622549400000!5m2!1sen!2sus"
+          width="100%"
+          height="300"
+          style="border:0;"
+          allowfullscreen=""
+          loading="lazy">
+        </iframe>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Bean Boutique. All rights reserved.</p>
+
+    <div class="footerMenu">
+      <div>
+        <h3>Help Center</h3>
+        <p class="footerMenu-item">FAQs, and support</p>
+        <p class="footerMenu-item">How Bean Boutique Works</p>
+        <p class="footerMenu-item">Request to @BeanBoutiqe Team</p>
+      </div>
+
+      <div>
+        <h3>Terms and Conditions</h3>
+        <p class="footerMenu-item">Account & Access</p>
+        <p class="footerMenu-item">User Behaviour</p>
+        <p class="footerMenu-item">Contact Us</p>
+      </div>
+
+      <div>
+        <h3>Privacy Policy</h3>
+        <p class="footerMenu-item">Cookies</p>
+        <p class="footerMenu-item">Your Rights</p>
+        <p class="footerMenu-item">Policy Updates</p>
+      </div>
+    </div>
+
+  <!-- Modal Popup for Email Signup -->
+  <div id="modal" class="modal">
+    <div class="modal-content">
+      <span class="close">&times;</span>
+      <h2>Welcome to Bean Boutique!</h2>
+      <p>Get 10% off your first purchase when you sign up for our newsletter.</p>
+      <form>
+        <input type="email" placeholder="Enter your email" required>
+        <!-- reCAPTCHA Widget -->
+        <div class="g-recaptcha" data-sitekey="YOUR_RECAPTCHA_SITE_KEY"></div>
+        <button type="submit">Sign Up</button>
+      </form>
+    </div>
+  </div>
+
+  <script>
+    let slideIndex = 0;
+    function showSlides() {
+      let slides = document.querySelectorAll(".slideshow img");
+      slides.forEach(slide => slide.classList.remove("active"));
+      slideIndex = (slideIndex + 1) % slides.length;
+      slides[slideIndex].classList.add("active");
+    }
+    setInterval(showSlides, 1000); // Change image every 3 seconds
+  </script>
+
+  <script src="scripts.js"></script>
+</body>
+</html>
